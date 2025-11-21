@@ -1,0 +1,1 @@
+# esercitazioneverifica1
